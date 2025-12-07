@@ -1,8 +1,8 @@
 package org.example.model;
 
 public class Motor {
-    int qtdPist;
-    int potencia;
+    private int qtdPist;
+    private int potencia;
 
     public Motor() {
         this.qtdPist = 0;
@@ -17,10 +17,4 @@ public class Motor {
 
     public void setPotencia(int potencia) { this.potencia = potencia; }
 
-    @Override
-    public String toString() {
-        return "Motor: " +
-                "qtdPist=" + qtdPist +
-                ", potencia=" + potencia ;
-    }
 }

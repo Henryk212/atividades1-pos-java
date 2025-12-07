@@ -1,13 +1,13 @@
 package org.example.model;
 
-public class Veiculo {
-    String placa;
-    String marca;
-    String modelo;
-    String cor;
-    Float velocMax;
-    int qtdRodas;
-    Motor motor;
+public abstract class Veiculo {
+    private String placa;
+    private String marca;
+    private String modelo;
+    private String cor;
+    private Float velocMax;
+    private int qtdRodas;
+    private Motor motor;
 
     public Veiculo() {
         placa = "";
@@ -18,6 +18,8 @@ public class Veiculo {
         qtdRodas = 0;
         motor = new Motor();
     }
+
+    public abstract float calcvel(float velocMax);
 
     public String getPlaca() { return placa; }
 
@@ -37,7 +39,7 @@ public class Veiculo {
 
     public Float getVelocMax() { return velocMax; }
 
-    public void setVelocMax(Float velocMax) { this.velocMax = velocMax; }
+    public final  void setVelocMax(Float velocMax) { this.velocMax = velocMax; }
 
     public int getQtdRodas() { return qtdRodas; }
 
@@ -47,15 +49,4 @@ public class Veiculo {
 
     public void setMotor(Motor motor) { this.motor = motor; }
 
-    @Override
-    public String toString() {
-        return "Veiculo :" +
-                "placa='" + placa + '\'' +
-                ", marca='" + marca + '\'' +
-                ", modelo='" + modelo + '\'' +
-                ", cor='" + cor + '\'' +
-                ", velocMax=" + velocMax +
-                ", qtdRodas=" + qtdRodas +
-                ", motor=" + motor;
-    }
 }
